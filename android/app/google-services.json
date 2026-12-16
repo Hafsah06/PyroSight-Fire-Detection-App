@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "705402496054",
+    "project_id": "pyrosight-fe65e",
+    "storage_bucket": "pyrosight-fe65e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705402496054:android:fb2c0456a5df64e213a497",
+        "android_client_info": {
+          "package_name": "com.example.firesafetyapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "705402496054-ivsrk7lf67dnkenegg520cttp518m9f6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firesafetyapp",
+            "certificate_hash": "51caf8b80ab9f60c673cf21b2dfadadcae679245"
+          }
+        },
+        {
+          "client_id": "705402496054-kci8tv8njlr4r13hro9a243ng132taam.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeYS9kLT1dOozabyvB7ctxwWjbvK5VXjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "705402496054-kci8tv8njlr4r13hro9a243ng132taam.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "705402496054-65o82h1letvhjsroo2suejk6r4m7qosh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.firesafetyapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
